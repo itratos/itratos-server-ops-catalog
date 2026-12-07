@@ -1,6 +1,6 @@
 {
-  "serial": 21,
-  "issued": "2026-11-27T08:20:45Z",
+  "serial": 24,
+  "issued": "2026-12-07T07:47:13Z",
   "purposes": [
     {
       "id": "shop",
@@ -1651,6 +1651,18 @@
       ],
       "releases": [
         {
+          "version": "6.2.2",
+          "date": "2026-12-01",
+          "security": true,
+          "fixes": "Joomla 1.5.0–5.4.11 und 6.0.0–6.2.1 (kritisch: PHP-Objektinjektion/RCE über den Datei-Cache; Abhilfe ohne Update: anderer Cache-Handler als „Datei“)",
+          "links": [
+            {
+              "title": "Joomla Security Centre [20261201] (CVE-2026-133347)",
+              "url": "https://developer.joomla.org/security-centre/1158-20261201-core-php-object-injection-through-file-cache-guard-handling.html"
+            }
+          ]
+        },
+        {
           "version": "6.2.1",
           "date": "2026-11-24",
           "security": true,
@@ -1705,6 +1717,18 @@
         {
           "version": "6.0.0",
           "date": "2025-10-14"
+        },
+        {
+          "version": "5.4.12",
+          "date": "2026-12-01",
+          "security": true,
+          "fixes": "Joomla 1.5.0–5.4.11 und 6.0.0–6.2.1 (kritisch: PHP-Objektinjektion/RCE über den Datei-Cache; Abhilfe ohne Update: anderer Cache-Handler als „Datei“)",
+          "links": [
+            {
+              "title": "Joomla Security Centre [20261201] (CVE-2026-133347)",
+              "url": "https://developer.joomla.org/security-centre/1158-20261201-core-php-object-injection-through-file-cache-guard-handling.html"
+            }
+          ]
         },
         {
           "version": "5.4.11",
@@ -3185,8 +3209,8 @@
         "msnbot"
       ],
       "source": "https://www.bing.com/toolbox/bingbot.json",
-      "fetched": "2026-11-26T10:47:47Z",
-      "expires": "2026-12-10T10:47:47Z",
+      "fetched": "2026-12-07T07:47:06Z",
+      "expires": "2026-12-21T07:47:06Z",
       "prefixes": [
         "13.66.139.0/24",
         "13.66.144.0/24",
@@ -3228,8 +3252,8 @@
         "google-extended"
       ],
       "source": "https://developers.google.com/static/search/apis/ipranges/googlebot.json",
-      "fetched": "2026-11-26T10:47:47Z",
-      "expires": "2026-12-10T10:47:47Z",
+      "fetched": "2026-12-07T07:47:06Z",
+      "expires": "2026-12-21T07:47:06Z",
       "prefixes": [
         "192.178.4.0/27",
         "192.178.4.128/27",
@@ -3558,8 +3582,8 @@
         "google-inspectiontool"
       ],
       "source": "https://developers.google.com/static/search/apis/ipranges/special-crawlers.json",
-      "fetched": "2026-11-26T10:47:47Z",
-      "expires": "2026-12-10T10:47:47Z",
+      "fetched": "2026-12-07T07:47:06Z",
+      "expires": "2026-12-21T07:47:06Z",
       "prefixes": [
         "107.178.192.0/27",
         "107.178.192.128/27",
@@ -3678,8 +3702,6 @@
         "136.124.142.96/27",
         "136.124.143.0/27",
         "136.124.143.32/27",
-        "136.124.144.0/27",
-        "136.124.144.32/27",
         "136.124.144.64/27",
         "192.178.16.0/27",
         "192.178.16.128/27",
@@ -4211,8 +4233,6 @@
         "2600:1900:0:3da::/64",
         "2600:1900:0:3db::/64",
         "2600:1900:0:3dc::/64",
-        "2600:1900:0:3f0::/64",
-        "2600:1900:0:3f1::/64",
         "2600:1900:0:3f2::/64",
         "2600:1900:0:40::/64",
         "2600:1900:0:410::/64",
@@ -4939,8 +4959,8 @@
         "chatgpt-user"
       ],
       "source": "https://openai.com/gptbot.json",
-      "fetched": "2026-11-26T10:47:47Z",
-      "expires": "2026-12-10T10:47:47Z",
+      "fetched": "2026-12-07T07:47:06Z",
+      "expires": "2026-12-21T07:47:06Z",
       "prefixes": [
         "104.208.184.192/28",
         "104.210.139.192/28",
@@ -4976,7 +4996,6 @@
         "135.13.64.240/28",
         "135.220.73.208/28",
         "135.220.73.240/28",
-        "135.222.99.32/28",
         "135.233.181.16/28",
         "135.234.64.0/24",
         "135.237.131.208/28",
@@ -5361,6 +5380,18 @@
         "9.234.96.192/28",
         "9.234.97.96/28"
       ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "otel-php-distro",
+      "version": "0.8.0",
+      "arch": "amd64",
+      "url": "https://github.com/open-telemetry/opentelemetry-php-distro/releases/download/v0.8.0/opentelemetry-php-distro_0.8.0_amd64.deb",
+      "size": 21035294,
+      "sha256": "29965bc7aa346249c47ca6ae5cab8df2e86106a54e5934861cfd418f1e17987e",
+      "sha512": "071d08f684a8b15b32a8046060b073092ee2e66ed59b783c2cb3e7644d665c77819f70d6e0356d04ce2a4896c6456e1d26b1c98ffddd2d123e72d0c0ed19e07e",
+      "licence": "Apache-2.0"
     }
   ]
 }
