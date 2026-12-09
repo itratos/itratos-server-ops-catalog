@@ -1,6 +1,6 @@
 {
-  "serial": 24,
-  "issued": "2026-12-07T07:47:13Z",
+  "serial": 25,
+  "issued": "2026-12-09T08:12:18Z",
   "purposes": [
     {
       "id": "shop",
@@ -2159,6 +2159,26 @@
       ],
       "releases": [
         {
+          "version": "6.7.17.0",
+          "date": "2026-12-03",
+          "security": true,
+          "links": [
+            {
+              "title": "GHSA-83rm-6c8r-g728 (vue-i18n)",
+              "url": "https://github.com/advisories/GHSA-83rm-6c8r-g728"
+            },
+            {
+              "title": "GHSA-8rc2-428q-7ww3 (vue-i18n)",
+              "url": "https://github.com/advisories/GHSA-8rc2-428q-7ww3"
+            },
+            {
+              "title": "Release-Notes 6.7.17.0",
+              "url": "https://github.com/shopware/shopware/releases/tag/v6.7.17.0"
+            }
+          ],
+          "note": "Admin- und Store-API: Zugriffsprüfung auf Felder und Assoziationen verschärft"
+        },
+        {
           "version": "6.7.16.2",
           "date": "2026-11-24"
         },
@@ -2402,6 +2422,10 @@
               "url": "https://github.com/advisories/GHSA-cgfj-hj93-rmh2"
             }
           ]
+        },
+        {
+          "version": "6.6.10.33",
+          "date": "2026-12-01"
         },
         {
           "version": "6.6.10.32",
@@ -2711,6 +2735,10 @@
       ],
       "releases": [
         {
+          "version": "14.3.13",
+          "date": "2026-12-08"
+        },
+        {
           "version": "14.3.12",
           "date": "2026-11-17"
         },
@@ -2785,6 +2813,10 @@
         {
           "version": "14.0.0",
           "date": "2025-11-25"
+        },
+        {
+          "version": "13.4.41",
+          "date": "2026-12-08"
         },
         {
           "version": "13.4.40",
@@ -3001,6 +3033,11 @@
         "wordpress.org"
       ],
       "releases": [
+        {
+          "version": "7.2",
+          "date": "2026-12-08",
+          "note": "Hauptversion; laut wordpress.org gilt die Reihe 7.1 damit als veraltet"
+        },
         {
           "version": "7.1.5",
           "date": "2026-11-18",
